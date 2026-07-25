@@ -1,0 +1,113 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 70%;
+  height: 70px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 10px;
+  text-align: center;
+  background: linear-gradient(to right, red, blue, green, yellow);
+  border-radius: 30px 0 30px 0;
+}
+
+header h1 {
+  color: white;
+}
+
+#dados {
+  background: linear-gradient(to left, red, blue, green, yellow);
+  width: 70%;
+  margin: auto;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 0 30px 0 30px;
+}
+
+#dados .dados {
+  padding: 8px;
+  width: 30%;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#dados #ptc {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: larger;
+  cursor: pointer;
+}
+
+#dados #ptc:hover {
+  background: linear-gradient(to right, red, blue, green, yellow);
+  color: white;
+}
+
+#dados #raiz {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: larger;
+  cursor: pointer;
+}
+
+#dados #raiz:hover {
+  background: linear-gradient(to right, red, blue, green, yellow);
+  color: white;
+}
+
+#dados #par {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: larger;
+  cursor: pointer;
+}
+
+#dados #par:hover {
+  background: linear-gradient(to right, red, blue, green, yellow);
+  color: white;
+}
+
+#dados #limpar {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: larger;
+  cursor: pointer;
+}
+
+#dados #limpar:hover {
+  background: linear-gradient(to right, red, blue, green, yellow);
+  color: white;
+}
+
+#res {
+    background: linear-gradient(to right, red, blue, green, yellow);
+    height: 50px;
+    width: 70%;
+    margin: auto;
+    margin-top: 50px;
+    text-align: center;
+    font-size: larger;
+    color: white;
+    border-radius: 30px 0 30px 0;
+}
+
+#res p {
+    padding: 10px;
+}

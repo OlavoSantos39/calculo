@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>
+            MENU INTERATIVO
+        </h1>
+    </header>
+    <div id="dados">
+        <input class="dados" type="number" placeholder="Digite um número:">
+        <input id="ptc" type="button" value="Segunda potência" onclick="potencia()">
+        <input id="raiz" type="button" value="Raiz quadrada" onclick="raiz()">
+        <input id="par" type="button" value="Par ou Impar" onclick="par()">
+        <input id="limpar" type="button" value="Limpar" onclick="limpar()">
+    </div>
+    <div id="res">
+        <p>
+            Seu resultado aqui: 
+        </p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
